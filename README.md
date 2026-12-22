@@ -24,15 +24,16 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 Final-year B.Tech Computer Science student.
-- ☕ Focused on Java Backend Development.
-- 🚀 Working with Spring Boot and REST APIs.
-- ☁️ Exploring AWS, GCP and Cloud Infrastructure.
-- 🐳 Learning containerization and orchestration with Docker and Kubernetes.
-- 🤖 Exploring Generative AI, LLMs and RAG.
-- 💡 Interested in backend architecture and distributed systems.
+- B.Tech in Computer Science and Engineering at GCET, Greater Noida.
+- Focused on Java backend development using Spring Boot, REST APIs, Hibernate and JPA.
+- &#x20;Interested in building scalable backend services and modular, distributed applications.
+- Familiar with AWS and GCP, with an interest in cloud infrastructure and deployment.
+- Working with Docker, Kubernetes, Nginx and GitHub Actions for containerization and CI/CD.
+- Exploring Generative AI, LLM APIs, Prompt Engineering and Retrieval-Augmented Generation (RAG).
+- Continuously strengthening my knowledge of system design, database management and software development practices.
+
 
 ---
 
@@ -76,24 +77,7 @@
 <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux"/>
 </p>
 
-### 🧠 Core Computer Science
 
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- DBMS and SQL
-- Operating Systems
-- Computer Networks
-- Design Patterns
-
-### 🤖 Generative AI
-
-- Large Language Models (LLMs)
-- Prompt Engineering
-- LLM APIs
-- Retrieval-Augmented Generation (RAG)
-- AI-assisted Development
-
----
 
 ## 📊 GitHub Statistics
 
