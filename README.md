@@ -1,14 +1,20 @@
 
 <div align="center">
 
-# Hi, I'm Abhishek Yadav 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:304FFE,100:00838F&height=220&section=header&text=Abhishek%20Yadav&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Java%20Backend%20Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descSize=17&descAlignY=60"/>
 
-### Java Backend Developer | Cloud & DevOps Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Cloud+%26+DevOps+Enthusiast;Building+Scalable+Backend+Services;Exploring+Distributed+Systems;Learning+and+Building+Every+Day" />
 
-Building backend services, exploring cloud infrastructure and learning distributed systems.
+<br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Abhi4821-181717?style=for-the-badge&logo=github)](https://github.com/Abhi4821)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/abhishek-yadav-53645b286/)
+<img src="https://komarev.com/ghpvc/?username=Abhi4821&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/abhishek-yadav-53645b286/">LinkedIn</a> •
+<a href="https://github.com/Abhi4821">GitHub</a> •
+<a href="https://leetcode.com/u/abhi_484321/">LeetCode</a> •
+<a href="https://www.codechef.com/users/abhi_4821">CodeChef</a>
 
 </div>
 
@@ -28,53 +34,66 @@ Building backend services, exploring cloud infrastructure and learning distribut
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-![Java](https://skillicons.dev/icons?i=java)
+### 💻 Programming Languages
 
-### Frontend Development
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react)
+<p>
+<img src="https://skillicons.dev/icons?i=java"/>
+</p>
 
-### Backend Development
-![Backend](https://skillicons.dev/icons?i=spring)
+### 🎨 Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
+</p>
+
+### ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring"/>
+</p>
 
 **Also working with:** Spring Data JPA, Hibernate, REST APIs, JWT, JDBC.
 
-### Cloud & DevOps
-![Cloud DevOps](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions)
+### ☁️ Cloud & DevOps
 
-### Databases
-![Databases](https://skillicons.dev/icons?i=mysql,redis)
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions"/>
+</p>
 
-### Tools & Platforms
-![Tools](https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux)
+### 🗄️ Databases
 
-### Core Computer Science
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- DBMS and SQL
-- Operating Systems
-- Computer Networks
-- Design Patterns
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,redis"/>
+</p>
 
-### Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- LLM APIs
-- Retrieval-Augmented Generation (RAG)
-- AI-assisted Development
+### 🔧 Tools & Platforms
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux"/>
+</p>
 
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhi4821&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhi4821&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhi4821&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhi4821&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Abhi4821&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Abhi4821&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhi4821&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -84,7 +103,7 @@ Building backend services, exploring cloud infrastructure and learning distribut
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Abhi4821/Abhi4821/output/github-contribution-grid-snake.svg)
+<img width="100%" src="https://raw.githubusercontent.com/Abhi4821/Abhi4821/output/github-contribution-grid-snake.svg"/>
 
 </div>
 
@@ -92,17 +111,31 @@ Building backend services, exploring cloud infrastructure and learning distribut
 
 ## 📫 Connect With Me
 
-- GitHub: [Abhi4821](https://github.com/Abhi4821)
-- LinkedIn: [Abhishek Yadav](https://linkedin.com/in/abhishek-yadav-53645b286/)
-- LeetCode: [abhi_484321](https://leetcode.com/u/abhi_484321/)
-- CodeChef: [abhi_4821](https://www.codechef.com/users/abhi_4821)
-
----
-
 <div align="center">
+
+<a href="https://github.com/Abhi4821">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/abhishek-yadav-53645b286/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/abhi_484321/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.codechef.com/users/abhi_4821">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+<br/><br/>
 
 ### 💻 Code. Optimize. Build. Repeat.
 
 ⭐ Thanks for visiting my profile!
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:304FFE,100:00838F&height=100&section=footer"/>
+
