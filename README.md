@@ -65,36 +65,6 @@ Building backend services, exploring cloud infrastructure and learning distribut
 
 ---
 
-## 🚀 Featured Projects
-
-### 1. ZenTalk – Real-Time Communication Platform
-- Java, Spring Boot, Microservices, WebSocket/STOMP.
-- Redis, MySQL and WebRTC.
-- JWT authentication and real-time communication.
-
-[View Source Code](https://github.com/Abhi4821/ZenHas)
-
-### 2. Voting System
-- Spring Boot, REST APIs and MySQL.
-- OTP-based voter verification.
-- AWS EC2, RDS, S3, Docker and Nginx.
-
-[View Source Code](https://github.com/Abhi4821/Voting-system)
-
-### 3. Portfolio System
-- Kotlin, Spring Boot and REST APIs.
-- JWT authentication and Android Jetpack Compose.
-- AWS EC2, RDS, S3 and GitHub Actions.
-
-[View Source Code](https://github.com/Abhi4821/Portfolio_System)
-
-### 4. Website Preview Application
-- React and Spring Boot.
-- MySQL and JWT authentication.
-
-[View Source Code](https://github.com/Abhi4821/Website-Preview-Application)
-
----
 
 ## 📊 GitHub Statistics
 
