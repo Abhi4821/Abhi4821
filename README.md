@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:512DA8,50:304FFE,100:00838F&amp;height=220&amp;section=header&amp;text=Abhishek%20Yadav&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Java%20Backend%20Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&amp;descSize=17&amp;descAlignY=60"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:512DA8,50:304FFE,100:00838F&amp;height=220&amp;section=header&amp;text=Abhishek%20Yadav&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn"/>
+
 
 <br/>
 
