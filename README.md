@@ -1,19 +1,14 @@
-
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:304FFE,100:00838F&height=160§ion=header&text=Abhishek%20Yadav&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:512DA8,50:304FFE,100:00838F&amp;height=220&amp;section=header&amp;text=Abhishek%20Yadav&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF¢er=true&vCenter=true&width=700&lines=Java+Backend+Developer;Cloud+%26+DevOps+Enthusiast;Building+Scalable+Backend+Services;Exploring+Distributed+Systems;Learning+and+Building+Every+Day" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;pause=1000&amp;color=00D9FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Java+Backend+Developer;Cloud+%26+DevOps+Enthusiast;Building+Scalable+Backend+Services;Exploring+Distributed+Systems;Learning+and+Building+Every+Day" />
+<img src="https://komarev.com/ghpvc/?username=Abhi4821&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Abhi4821&amp;label=PROFILE+VIEWS&amp;color=blueviolet&amp;style=for-the-badge"/>
-
-<br/><br/>
+<br/>
 
 <a href="https://linkedin.com/in/abhishek-yadav-53645b286/">LinkedIn</a> •
 <a href="https://github.com/Abhi4821">GitHub</a> •
@@ -22,126 +17,49 @@
 
 </div>
 
----
-
-##  About Me
-
+## About Me
 - B.Tech in Computer Science and Engineering at GCET, Greater Noida.
 - Focused on Java backend development using Spring Boot, REST APIs, Hibernate and JPA.
-- &#x20;Interested in building scalable backend services and modular, distributed applications.
+- Interested in building scalable backend services and modular, distributed applications.
 - Familiar with AWS and GCP, with an interest in cloud infrastructure and deployment.
 - Working with Docker, Kubernetes, Nginx and GitHub Actions for containerization and CI/CD.
 - Exploring Generative AI, LLM APIs, Prompt Engineering and Retrieval-Augmented Generation (RAG).
 - Continuously strengthening my knowledge of system design, database management and software development practices.
 
-
----
-
 ## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java"/>
-</p>
-
-### 🎨 Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
-</p>
-
-### ⚙️ Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring"/>
-</p>
-
-**Also working with:** Spring Data JPA, Hibernate, REST APIs, JWT, JDBC.
-
-### ☁️ Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,redis"/>
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux"/>
-</p>
-
-
+| Category | Technologies |
+| :--- | :--- |
+| **💻 Languages & Backend** | <img src="https://skillicons.dev/icons?i=java,spring" height="35"/> <br/> *Also working with:* Spring Data JPA, Hibernate, REST APIs, JWT, JDBC |
+| **🎨 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react" height="35"/> |
+| **☁️ Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,githubactions" height="35"/> |
+| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mysql,redis" height="35"/> |
+| **🔧 Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode,linux" height="35"/> |
 
 ## 📊 GitHub Statistics
-
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Abhi4821&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhi4821&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Abhi4821&amp;theme=tokyonight&amp;hide_border=true"/>
-
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Abhi4821&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhi4821&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="150" src="https://streak-stats.demolab.com?user=Abhi4821&theme=tokyonight&hide_border=true"/>
 </div>
-
----
 
 ## 📈 Contribution Activity
-
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhi4821&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true"/>
-
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhi4821&theme=tokyo-night&hide_border=true&area=true"/>
 </div>
-
----
 
 ## 🐍 Contribution Snake
-
 <div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/Abhi4821/Abhi4821/output/github-contribution-grid-snake.svg"/>
-
+  <img width="90%" src="https://raw.githubusercontent.com/Abhi4821/Abhi4821/output/github-contribution-grid-snake.svg"/>
 </div>
-
----
 
 ## 📫 Connect With Me
-
 <div align="center">
-
-<a href="https://github.com/Abhi4821">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/abhishek-yadav-53645b286/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/abhi_484321/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black"/>
-</a>
-
-<a href="https://www.codechef.com/users/abhi_4821">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&amp;logo=codechef&amp;logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### 💻 Code. Optimize. Build. Repeat.
-
-⭐ Thanks for visiting my profile!
-
+  <a href="https://github.com/Abhi4821"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/abhishek-yadav-53645b286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/u/abhi_484321/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+  <a href="https://www.codechef.com/users/abhi_4821"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/></a>
+  <br/>
+  **💻 Code. Optimize. Build. Repeat.** • ⭐ Thanks for visiting my profile!
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:512DA8,50:304FFE,100:00838F&amp;height=100&amp;section=footer"/>
-
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:304FFE,100:00838F&height=80§ion=footer"/>
